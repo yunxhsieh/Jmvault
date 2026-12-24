@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>絕美見證寶庫</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-title" content="見證寶庫">
+<meta name="application-name" content="見證寶庫">
+<meta name="theme-color" content="#4b5746">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: 溫柔、俐落、像皇家寫給夥伴的一封邀請
+IDEA: 一個會被大家慢慢裝滿的「寶庫瓶」
+PICTURE: 首頁集氣瓶，小白瓶珍珠白＋法樂蓬玫瑰色一層層往上
+COLOUR/TYPE: 米白底、灰綠色帶、珍珠白、玫瑰色；Noto Sans TC
+LAYOUT: 手機優先，底部分頁列；桌機上方導覽
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f4ed,#12150f);--ink:light-dark(#232820,#f1f0e8);--muted:light-dark(#6a6e63,#b3b8aa);
+--plum:light-dark(#4b5746,#1d2419);--onplum:#f7f3ea;--purple:light-dark(#5b6b53,#adc09f);--cocoa:light-dark(#a5524a,#f0a99c);
+--milk:light-dark(#fbefeb,#2c1f1d);--lilac:light-dark(#e8ece2,#20281d);--line:light-dark(#e2ddd1,#343b30);
+--card:light-dark(#fffdf8,#1a1f17);--ok:light-dark(#1d7f55,#5fd09c);--warn:light-dark(#b4380e,#ff9a6b);--warnbg:light-dark(#fff1ea,#3a1f14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(24px,4vw,56px)}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,6vw,46px);font-weight:900}
+h2{font-size:clamp(24px,4vw,32px);font-weight:900}
+h3{font-size:18px;font-weight:700}
+p{margin:0 0 .8em}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+/* top */
+.top{position:sticky;top:0;z-index:20;background:var(--plum);color:var(--onplum);padding-top:env(safe-area-inset-top)}
+.top .wrap{display:flex;align-items:center;gap:16px;height:56px}
+.brand{font-weight:900;letter-spacing:.04em;font-size:18px;white-space:nowrap;text-decoration:none;color:inherit}
+.brand span{color:#d3dfc6}
+.dnav{display:flex;gap:4px;margin-left:auto}
+.dnav a,.bnav a{color:inherit;text-decoration:none;border-radius:999px}
+.dnav a{padding:8px 14px;font-size:15px;opacity:.8}
+.dnav a.on{background:rgba(255,255,255,.14);opacity:1}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);display:none;padding-bottom:env(safe-area-inset-bottom)}
+.bnav .row{display:grid;grid-template-columns:repeat(5,1fr)}
+.bnav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 6px;font-size:12px;color:var(--muted);min-height:56px}
+.bnav a svg{width:24px;height:24px}
+.bnav a.on{color:var(--purple);font-weight:700}
+.bnav a.plus span.ic{background:var(--purple);color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;margin-top:-4px}
+@media(max-width:760px){.dnav{display:none}.bnav{display:block}}
+@media(min-width:761px){body{padding-bottom:0}}
+.demo{background:var(--warnbg);color:var(--warn);font-size:14px;text-align:center;padding:6px 12px}
+/* views */
+.view{display:none}.view.on{display:block}
+/* hero */
+.hero{background:var(--plum);color:var(--onplum)}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.hero p{color:#e4e9dc}
+.jarbox{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.jar{width:clamp(140px,26vw,200px);height:auto;display:block}
+.big{font-size:clamp(44px,9vw,72px);font-weight:900;line-height:1}
+.big small{font-size:.38em;font-weight:500;opacity:.8}
+.prize{display:inline-block;margin-top:10px;background:rgba(255,255,255,.12);border-radius:12px;padding:8px 12px;font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:10px;color:#e4e9dc}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--purple);color:#fff;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;border:1.5px solid currentColor;color:inherit}
+.btn.light{background:#fff;color:#3b4636}
+.btn.sm{min-height:38px;padding:0 14px;font-size:14px}
+.btn.ok{background:var(--ok)}
+.btn.no{background:transparent;color:var(--warn);border:1.5px solid var(--warn)}
+.btn:disabled{opacity:.5;cursor:default}
+@media(max-width:600px){.hero .grid{grid-template-columns:1fr}.jarbox{grid-template-columns:120px 1fr}.jar{width:120px}}
+/* tiers */
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tier{background:var(--milk);border-radius:16px;padding:16px}
+.tier b{display:block;font-size:30px;font-weight:900;color:var(--cocoa);line-height:1.1}
+.tier.on{background:var(--purple);color:#fff}.tier.on b{color:#fff}
+.pk{font-size:15px}
+.giftline{margin-top:12px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#f3e6c8,#e4cf9f);color:#3b4636;font-size:15px}
+.bonus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.bn{border:1.5px dashed var(--purple);border-radius:16px;padding:12px 14px;background:var(--card)}
+.bn b{display:block;color:var(--purple)}.bn span{font-size:14px}
+@media(max-width:600px){.bonus{grid-template-columns:1fr}}
+/* cards */
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.thank{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
+.thank .who{font-weight:700}
+.chip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:500;white-space:nowrap}
+.p-小白瓶{background:light-dark(#edf0f6,#1f232c);color:light-dark(#46557a,#c7d3ea)}
+.p-法樂蓬{background:var(--milk);color:var(--cocoa)}
+.empty{border:1.5px dashed var(--line);border-radius:16px;padding:28px;text-align:center;color:var(--muted)}
+/* form */
+.form{max-width:640px}
+.field{margin-bottom:22px}
+.field>label,.lab{display:block;font-weight:700;margin-bottom:8px}
+.hint{font-size:14px;color:var(--muted);margin-top:6px}
+input[type=text],input[type=tel],input[type=password],input[type=number],textarea,select{width:100%;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+textarea{min-height:170px;resize:vertical;line-height:1.7}
+.two{display:grid;grid-template-columns:1fr 140px;gap:10px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card)}
+.seg button.on{border-color:var(--purple);background:var(--purple);color:#fff;font-weight:700}
+.seg.prod button.on[data-v=法樂蓬]{background:var(--cocoa);border-color:var(--cocoa)}
+.prompts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.prompts button{border:0;background:var(--lilac);color:var(--purple);border-radius:999px;padding:6px 12px;font-size:14px;min-height:36px}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.ph{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--milk)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph button{position:absolute;top:4px;right:4px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:16px;line-height:1}
+.addph{aspect-ratio:1;border-radius:12px;border:1.5px dashed var(--purple);display:grid;place-items:center;text-align:center;color:var(--purple);font-size:14px;cursor:pointer;background:var(--lilac)}
+.addph input{display:none}
+.check{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:var(--milk);cursor:pointer}
+.check input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--purple)}
+.flagbox{display:none;margin-top:8px;background:var(--warnbg);color:var(--warn);border-radius:12px;padding:10px 12px;font-size:14px}
+.flagbox.on{display:block}
+.counter{font-size:13px;color:var(--muted);text-align:right;margin-top:4px}
+/* library */
+.filters{display:grid;gap:10px;margin-bottom:16px}
+.tagrow{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.tagrow button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px;min-height:36px}
+.tagrow button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.sc{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--milk);scrollbar-width:none}
+.strip a{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:4/3;display:block}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.sc .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--muted)}
+.story{white-space:pre-wrap;font-size:15px;line-height:1.75}
+.story.clamp{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.more{border:0;background:none;color:var(--purple);padding:0;font-size:14px;text-align:left}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.star{background:#4b5746;color:#e6eedc}
+.npic{font-size:12px;color:var(--muted);padding:4px 16px 0}
+.uses{font-size:13px;color:var(--cocoa);font-weight:700}
+.concern{background:light-dark(#fff4e0,#33260f);color:light-dark(#9a5b00,#ffc66b)}
+.tagrow.cq button.on{background:var(--cocoa);border-color:var(--cocoa);color:#fff}
+.tpl-tabs{display:flex;gap:6px;margin:10px 0}
+.tpl-tabs button{flex:1;min-height:42px;border-radius:999px;border:1.5px solid var(--line);background:var(--card)}
+.tpl-tabs button.on{background:var(--purple);border-color:var(--purple);color:#fff;font-weight:700}
+.cardimg{width:100%;max-width:230px;display:block;margin:10px auto;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+/* me */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--lilac);border-radius:16px;padding:14px}
+.stat b{display:block;font-size:30px;font-weight:900;line-height:1.1;color:var(--purple)}
+.ladder{display:flex;align-items:center;gap:0;margin:18px 0 6px}
+.step{flex:1;text-align:center;font-size:13px;color:var(--muted)}
+.step i{display:grid;place-items:center;margin:0 auto 6px;width:38px;height:38px;border-radius:50%;border:2px solid var(--line);font-style:normal;font-weight:900;background:var(--card);color:var(--muted)}
+.step.on i{background:var(--purple);border-color:var(--purple);color:#fff}
+.bar{height:4px;flex:1;background:var(--line);margin-bottom:26px}.bar.on{background:var(--purple)}
+.giftbox{border-radius:16px;padding:16px;background:var(--milk);margin:14px 0}
+.st{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.st-pending{background:var(--lilac);color:var(--purple)}.st-approved{background:light-dark(#e3f5ec,#173527);color:var(--ok)}.st-rejected{background:var(--warnbg);color:var(--warn)}
+.mylist{display:grid;gap:10px}
+.myrow{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start;border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--card)}
+.myrow img{width:64px;height:64px;object-fit:cover;border-radius:10px;background:var(--milk)}
+/* rules */
+.rule-hero{background:var(--plum);color:var(--onplum)}
+.rule-hero .one{font-size:clamp(26px,5vw,40px);font-weight:900;line-height:1.2}
+.rule-hero .one em{font-style:normal;color:#d3dfc6}
+.law{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lawc{border-radius:16px;padding:16px;background:var(--lilac)}
+.lawc .amt{font-size:clamp(22px,4vw,28px);font-weight:900;color:var(--purple);white-space:nowrap}
+.lawc.hot{background:var(--warnbg)}.lawc.hot .amt{color:var(--warn)}
+.redwords{display:flex;flex-wrap:wrap;gap:6px}
+.okwords span{background:light-dark(#eef8f2,#14261c)!important;color:light-dark(#145c3d,#9fe3bf)!important;text-decoration:none!important}
+.redwords span{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:4px 10px;font-size:14px;text-decoration:line-through;text-decoration-thickness:1.5px}
+.swap{display:grid;gap:10px}
+.sw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.sw div{padding:12px 14px;font-size:15px}
+.sw .x{background:var(--warnbg);color:var(--warn)}
+.sw .o{background:light-dark(#eef8f2,#14261c);color:light-dark(#145c3d,#9fe3bf)}
+.sw b{display:block;font-size:12px;margin-bottom:2px}
+.prodh{display:flex;align-items:center;gap:8px;margin:22px 0 10px}
+.prodh i{width:14px;height:14px;border-radius:50%}
+.ck{display:grid;gap:8px}
+.ckdone{display:none;margin-top:12px;background:light-dark(#e3f5ec,#173527);color:var(--ok);border-radius:12px;padding:12px 14px;font-weight:700}
+.ckdone.on{display:block}
+ul.tight{margin:0;padding-left:1.2em}ul.tight li{margin-bottom:6px}
+@media(max-width:600px){.law{grid-template-columns:1fr}.sw{grid-template-columns:1fr}.tiers{gap:6px}.tier{padding:12px}.tier b{font-size:20px;white-space:nowrap}}
+/* admin */
+.tabs{display:flex;gap:6px;margin:10px 0 16px;overflow-x:auto}
+.tabs button{flex:none;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card)}
+.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rv{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:14px;margin-bottom:12px}
+.rvph{display:flex;gap:6px;overflow-x:auto;margin:8px 0}
+.rvph a{flex:none}.rvph img{width:110px;height:110px;object-fit:cover;border-radius:10px;display:block;background:var(--milk)}
+.flagchips{display:flex;flex-wrap:wrap;gap:4px}
+.flagchips span{background:var(--warnbg);color:var(--warn);font-size:13px;border-radius:6px;padding:1px 8px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:13px;color:var(--muted);font-weight:500}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td input{padding:8px 10px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--muted);font-size:13px}.stack td.n{text-align:start}}
+/* overlay */
+.ov{position:fixed;inset:0;background:rgba(20,24,18,.55);z-index:50;display:none;align-items:flex-end;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.dlg{background:var(--card);border-radius:20px;max-width:480px;width:100%;padding:20px;max-height:85vh;overflow:auto;margin-bottom:env(safe-area-inset-bottom)}
+@media(min-width:601px){.ov{align-items:center}}
+.dlg .acts{justify-content:flex-end}
+.toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:.25s;z-index:60;white-space:nowrap}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.loading{color:var(--muted);padding:24px 0}
+.fill{transition:y 1.2s ease,height 1.2s ease}
+@media(prefers-reduced-motion:reduce){.fill,.toast{transition:none}}
+/* 得獎儀式 */
+.cele{position:fixed;inset:0;z-index:70;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,24,18,.72)}
+.cele.on{display:flex}
+.cele-box{position:relative;width:100%;max-width:360px;text-align:center;color:#fff}
+.cele-box h3{font-size:24px;margin:0 0 6px}
+.cele-box p{color:#e4e9dc;margin:0 0 14px}
+.ticket{position:relative;margin:14px auto 18px;max-width:320px;border-radius:18px;padding:22px 20px;background:linear-gradient(135deg,#f3e6c8,#d9bd84);color:#3b4636;box-shadow:0 18px 40px rgba(0,0,0,.35);animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
+.ticket:before,.ticket:after{content:"";position:absolute;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:rgba(20,24,18,.72)}
+.ticket:before{left:-13px}.ticket:after{right:-13px}
+.ticket .t1{font-size:13px;letter-spacing:.1em}
+.ticket .t2{font-size:26px;font-weight:900;margin:4px 0}
+.ticket .t3{border-top:2px dashed rgba(59,70,54,.35);margin-top:12px;padding-top:10px;font-size:14px;text-align:left}
+.ticket .t3 div{margin:3px 0}
+.pack{background:linear-gradient(135deg,#eef1e8,#c9d6bd)}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:71}
+.confetti i{position:absolute;top:-20px;width:9px;height:14px;border-radius:2px;animation:fall linear forwards}
+@keyframes pop{0%{transform:scale(.4) rotate(-8deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){.ticket{animation:none}.confetti{display:none}}
+footer{padding:28px 0 36px;color:var(--muted);font-size:13px;text-align:center}
+footer a{color:inherit}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home">絕美<span>見證寶庫</span></a>
+  <nav class="dnav" id="dnav">
+    <a href="#home" data-v="home">首頁</a><a href="#submit" data-v="submit">我要投稿</a><a href="#library" data-v="library">素材庫</a><a href="#me" data-v="me">我的獎勵</a><a href="#rules" data-v="rules">合規提醒</a>
+  </nav>
+</div></header>
+<div class="demo" id="demo" hidden>預覽模式：目前顯示的是範例資料，接上 Google 試算表後就會變成真的　<button type="button" id="demoCele" style="border:0;background:var(--warn);color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;min-height:30px">看得獎畫面 ▶</button></div>
+
+<main>
+<!-- 首頁 -->
+<section class="view" id="v-home">
+  <div class="hero band"><div class="wrap grid">
+    <div>
+      <h1>每一則真實分享，<br>都是團隊的底氣</h1>
+      <p>把你和顧客用小白瓶、法樂蓬的小故事和照片放進寶庫。以後要發文，大家隨時都找得到，不用再往上翻聊天室。</p>
+      <div class="cta"><a class="btn light" href="#submit">我要投稿</a><a class="btn ghost" href="#library">逛素材庫</a></div>
+    </div>
+    <div class="jarbox">
+      <svg class="jar" viewBox="0 0 200 250" role="img" aria-label="活動集氣瓶">
+        <defs><clipPath id="jc"><path d="M58 40h84v18c0 8 22 18 22 40v118c0 14-10 24-24 24H60c-14 0-24-10-24-24V98c0-22 22-32 22-40z"/></clipPath>
+        <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".2" stop-color="#fff" stop-opacity=".28"/><stop offset=".32" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+        <rect x="50" y="22" width="100" height="22" rx="6" fill="#d3dfc6"/>
+        <path d="M58 40h84v18c0 8 22 18 22 40v118c0 14-10 24-24 24H60c-14 0-24-10-24-24V98c0-22 22-32 22-40z" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.55)" stroke-width="3"/>
+        <g clip-path="url(#jc)">
+          <rect class="fill" id="jarCocoa" x="30" y="240" width="140" height="0" fill="#d08a7e"/>
+          <rect class="fill" id="jarPurple" x="30" y="240" width="140" height="0" fill="#eef1f7"/>
+          <rect x="30" y="30" width="140" height="220" fill="url(#gl)"/>
+        </g>
+        <g fill="#e6eedc" opacity=".9"><circle cx="30" cy="70" r="3"/><circle cx="176" cy="120" r="2.5"/><circle cx="18" cy="160" r="2"/></g>
+      </svg>
+      <div>
+        <div class="small" style="color:#e4e9dc">活動期間全團集氣 <span id="hPeriod"></span></div>
+        <div class="big"><span id="hProg">–</span><small> / <span id="hGoal">100</span> 則</small></div>
+        <div class="prize" id="hPrize">全團累積達標，皇家加碼抽獎！</div>
+        <div class="legend"><span><i class="dot" style="background:#eef1f7"></i>小白瓶 <b id="hP1">0</b></span><span><i class="dot" style="background:#d08a7e"></i>法樂蓬 <b id="hP2">0</b></span><span id="hPeople"></span></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>分享就送試用包</h2>
+    <p class="muted">活動期間 <b id="tPeriod">11/19–12/7</b>，每則通過皇家審核就算數，試用包的品項和數量由皇家安排。</p>
+    <div class="tiers">
+      <div class="tier"><b>1–2 則</b><span class="pk">共 1 包</span></div>
+      <div class="tier"><b>3–4 則</b><span class="pk">共 2 包</span></div>
+      <div class="tier"><b>5 則以上</b><span class="pk">共 3 包＋抽獎券 1 張</span></div>
+    </div>
+    <div class="giftline">🎁 皇家驚喜禮共 <b>6 份</b>，活動結束後從所有抽獎券中抽出，抽獎券越多、機會越大</div>
+    <div class="bonus">
+      <div class="bn"><b>★ 被皇家選為精選</b><span>每則再得皇家驚喜禮抽獎券 1 張</span></div>
+      <div class="bn"><b>♡ 故事被夥伴用滿 5 次</b><span>再送 1 包，不受 3 包上限限制（每則故事限一次）</span></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>謝謝你們的分享</h2>
+    <p class="muted">這次活動放進寶庫的故事</p>
+    <div class="wall" id="wall"><div class="loading">載入中…</div></div>
+  </div></div>
+</section>
+
+<!-- 投稿 -->
+<section class="view" id="v-submit"><div class="wrap band">
+  <h2>我要投稿</h2>
+  <p class="muted">一張照片＋幾句真心話就可以。發文前記得看一下 <a href="#rules" style="color:var(--purple)">合規提醒</a>。</p>
+  <form class="form" id="fSub" novalidate>
+    <div class="field">
+      <span class="lab">你的名字</span>
+      <div class="two"><input type="text" id="sName" placeholder="團隊裡大家叫你的名字" maxlength="30" autocomplete="nickname"><input type="tel" id="sTail" placeholder="手機末4碼" maxlength="4" inputmode="numeric" pattern="\d{4}"></div>
+      <div class="hint">手機末 4 碼只用來幫你累計獎勵，不會公開。</div>
+    </div>
+    <div class="field"><span class="lab">哪一款產品？</span><div class="seg prod" id="sProd"><button type="button" data-v="小白瓶">小白瓶</button><button type="button" data-v="法樂蓬">法樂蓬</button></div></div>
+    <div class="field"><span class="lab">這是誰的故事？</span><div class="seg" id="sKind"><button type="button" data-v="自己用">我自己用</button><button type="button" data-v="家人使用">家人使用</button><button type="button" data-v="顧客回饋">顧客回饋</button><button type="button" data-v="對話截圖">對話截圖</button><button type="button" data-v="生活照">生活照</button></div></div>
+    <div class="field">
+      <span class="lab">照片（1–6 張）</span>
+      <div class="photos" id="sPhotos"><label class="addph" id="addPh"><input type="file" id="sFile" accept="image/*" multiple><span>＋<br>加照片</span></label></div>
+      <div class="hint">照片會自動壓縮並加上「絕美團隊」浮水印。顧客的臉、名字、頭像請先遮好。</div>
+    </div>
+    <div class="field">
+      <label for="sStory">你的故事</label>
+      <div class="prompts" id="prompts"></div>
+      <textarea id="sStory" maxlength="2000" placeholder="點上面的句子開頭，接著寫下去就可以囉。至少 3 句，寫感受、寫生活，不寫療效。"></textarea>
+      <div class="counter" id="sCount">0 字</div>
+      <div class="flagbox" id="sFlag"></div>
+    </div>
+    <div class="field"><span class="lab">標籤（可複選）</span><div class="seg" id="sTags"></div></div>
+    <div class="field"><span class="lab">這則故事可以回應顧客哪些猶豫？（可複選）</span><div class="seg" id="sCon"></div><div class="hint">夥伴遇到猶豫的顧客時，可以用這個找到你的故事。</div></div>
+    <div class="field"><label class="check"><input type="checkbox" id="sConsent"><span id="consentText">我同意團隊夥伴使用這則分享發文。</span></label></div>
+    <button class="btn" id="sBtn" type="submit" style="width:100%">送出投稿</button>
+  </form>
+</div></section>
+
+<!-- 素材庫 -->
+<section class="view" id="v-library"><div class="wrap band">
+  <h2>素材庫</h2>
+  <p class="muted">都是通過皇家審核的真實分享。可以一鍵複製文案，點照片開原圖，長按就能存下來。</p>
+  <div class="filters">
+    <input type="text" id="lQ" placeholder="搜尋關鍵字，例如：早餐、上班族">
+    <div class="seg" id="lProd"><button type="button" data-v="" class="on">全部</button><button type="button" data-v="小白瓶">小白瓶</button><button type="button" data-v="法樂蓬">法樂蓬</button><button type="button" data-v="★">皇家精選</button></div>
+    <div class="tagrow" id="lTags"></div>
+    <div class="small muted" style="margin-top:2px">顧客在猶豫什麼？</div>
+    <div class="tagrow cq" id="lCon"></div>
+  </div>
+  <div class="small muted" id="lCount"></div>
+  <div class="lib" id="lib"><div class="loading">載入中…</div></div>
+</div></section>
+
+<!-- 我的 -->
+<section class="view" id="v-me"><div class="wrap band">
+  <h2>我的獎勵</h2>
+  <div id="meLogin" class="form">
+    <p class="muted">輸入投稿時填的名字和手機末 4 碼。</p>
+    <div class="two"><input type="text" id="mName" placeholder="名字" maxlength="30"><input type="tel" id="mTail" placeholder="末4碼" maxlength="4" inputmode="numeric"></div>
+    <div style="margin-top:12px"><button class="btn" id="mBtn" type="button">查看</button></div>
+  </div>
+  <div id="meBox" hidden></div>
+</div></section>
+
+<!-- 合規提醒 -->
+<section class="view" id="v-rules">
+  <div class="rule-hero band"><div class="wrap">
+    <div class="small" style="color:#e4e9dc;margin-bottom:8px">發文前，花 1 分鐘看完</div>
+    <div class="one">分享<em>感受</em>，不宣稱<em>效果</em>。</div>
+    <p style="margin-top:12px;color:#e4e9dc;max-width:640px">小白瓶（萬用油）、法樂蓬（洗髮露、養髮原液）都是用在身上的產品，宣傳有法規要守。寫得安全，是在保護你自己，也保護整個團隊。</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>法規怎麼說</h2>
+    <p>萬用油、洗髮露、養髮原液屬於化粧品。依《化粧品衛生安全管理法》第 10 條，宣傳不能寫得虛偽、誇大，更不能宣稱醫療效能。個人 IG、限動、私訊截圖也都算在內。</p>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>紅燈詞，看到就換掉</h2>
+    <div class="redwords" id="redwords"></div>
+    <p class="small muted" style="margin-top:10px">投稿時系統會自動幫你偵測這些詞。</p>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>這樣寫 → 改成這樣</h2>
+    <p class="muted">重點放在使用感受、香味、習慣和生活的改變。</p>
+    <div id="swaps"></div>
+    <div class="giftbox" style="margin-top:18px">
+      <h3 style="margin-bottom:6px">產品特色，可以這樣寫</h3>
+      <ul class="tight">
+        <li><b>小白瓶（急救小白瓶）</b>：12 種西班牙頂級天然植物油、30 秒快速吸收不黏膩、從頭髮到身體都能用、法國百年調香世家香氛（前調檸檬、蘋果、柑橙，中調黑醋栗、梔子花，後調琥珀、檀香）、通過 Ellead 人體貼膚測試溫和不刺激、孕哺乳婦可用、11 大無添加（無礦物油、Paraben 防腐劑、果酸、酒精、A 酸、8 大重金屬、MI/MCI、類固醇、螢光劑、雌激素、歐盟禁用 1371 種物質）、SGS 多項檢驗合格、香氛通過 IFRA／SDS 認證且無歐盟 26 項過敏源、防漏壓頭（左轉鎖、右轉開）、連續 4 年世界品質標章金獎、連續 2 年國家品牌玉山獎</li>
+        <li><b>顧客問「怎麼顏色變深了」</b>：天然植物油含植物固醇、生育酚、天然色素等成分，色澤會隨時間和保存環境有些差異，這是正常的自然變化</li>
+        <li><b>小白瓶用在臉上</b>：乾性肌可以全臉用；混合肌、中性肌、敏感肌在乾燥處少量用；油性肌、痘痘肌只在局部乾燥處薄擦，按摩後要沖洗；雷射術後前 7 天（沒有開放性傷口）可以用</li>
+        <li><b>法樂蓬</b>：洗髮露＋養髮原液、台灣養髮權威醫師沈彥廷研發監製、世界品質評鑑大賞（洗髮露金獎、養髮原液特金獎）、經 Ellead 人體臨床實驗認證「4 週有效養髮，強健髮根，活化頭皮」、溫和不刺激</li>
+        <li><b>成分名稱可以提</b>：洗髮露有羊毛來源水解角蛋白、熱反應角蛋白、水鳥來源羽絨＆羽毛角蛋白、複合型胺基酸、白芒花籽油、卡卡杜李、巴西乳香莓、鋅PCA；養髮原液有生物素三肽-1、乙醯基四肽-3、維生素B群、婕樂纖獨家養髮配方（側柏葉、齊墩果、艾葉等 9 種植萃）。<b>成分功效請用下面的可公開說法，不要照抄培訓圖卡。</b></li>
+        <li><b>頭皮相關</b>：只能寫清爽、舒服這類感受。<b>不能寫改善異位性皮膚炎、濕疹、紅腫</b>，就算是真實經驗也一樣</li>
+      </ul>
+    </div>
+
+    <h2 style="margin-top:28px">法樂蓬：公司提供的可公開說法</h2>
+    <p class="muted">可以用在 Reels、賣場、限動精選、貼文（洗髮露＋養髮原液，摘自衛福部化粧品廣告法規）。</p>
+    <div class="redwords okwords" id="okwords"></div>
+
+    <h2 style="margin-top:28px">法樂蓬：公司公告不可使用</h2>
+    <p class="muted">文字、影片、圖片只要提及或影射，都不行。</p>
+    <div class="swap">
+      <div class="sw"><div class="x"><b>✕ 誇大類</b>減少落髮、掉髮（包括手拿排水孔頭髮的照片）／頭頂不再光禿禿、光溜溜／避免稀疏、避免髮量稀少／毛囊、毛鱗片／去屑、抗頭皮屑</div><div class="x"><b>✕ 醫療效能類</b>生髮、長頭髮／毛髮生長、促進（刺激）毛髮生長／讓頭髮變多、毛髮增多／其他類似生髮長頭髮的詞句</div></div>
+    </div>
+
+    <h2 style="margin-top:28px">培訓圖卡不能直接公開</h2>
+    <p>標註「<b>僅供內部教育（訓練參考）使用</b>」的圖卡，請不要直接發，也不要把裡面的數字和說法寫進文案：</p>
+    <ul class="tight">
+      <li><b>法樂蓬</b>：減少脫髮 54%／71%、受測者掉髮根數對比、減少頭皮發炎 73%、刺激毛髮生長 +66%、生長期頭髮增加、產後落髮／鬼剃頭／髮際線空洞等適用族群、「運用在醫學治療」「加速傷口癒合」</li>
+      <li><b>小白瓶</b>：改善橘皮 18.2%、肌膚循環 +354%、消除水腫、改善或淡化妊娠紋與肥胖紋、北極紅球藻「修復再生」、桃柘羅漢松「抗菌」「用在外用藥物中」、消炎抗菌、「有藥物的效果」、1 天有感 4 天見效、按摩瘦臉瘦腿、醫師推薦、使用前後對比照</li>
+    </ul>
+    <p class="small muted">要公開分享，請用公司提供的 Reels、賣場、限動精選、貼文素材和可公開文字 eDM。</p>
+
+    <h2 style="margin-top:28px">醫師肖像：4 可 4 不</h2>
+    <div class="swap">
+      <div class="sw"><div class="o"><b>○ 可以</b>使用公司提供的醫師影片</div><div class="x"><b>✕ 不可以</b>醫師搭配療效文字，例如生髮、長頭髮</div></div>
+      <div class="sw"><div class="o"><b>○ 可以</b>寫「台灣養髮權威醫師沈彥廷研發監製」</div><div class="x"><b>✕ 不可以</b>重製、剪輯醫師影片</div></div>
+      <div class="sw"><div class="o"><b>○ 可以</b>公開使用公司提供的醫師 eDM</div><div class="x"><b>✕ 不可以</b>擷取醫師肖像自己做素材</div></div>
+      <div class="sw"><div class="o"><b>○ 可以</b>用公司的醫師 eDM 或影片時 tag 醫師 IG：dr.jimmy_my_beauty_secret（請勿提及療效）</div><div class="x"><b>✕ 不可以</b>寫「醫師代言」，只能寫研發監製</div></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>照片也要注意</h2>
+    <ul class="tight">
+      <li>顧客照片、對話截圖，要先問過顧客同意。</li>
+      <li>顧客的臉、名字、大頭貼都要遮好。</li>
+      <li>別放使用前後對比照、體重計數字、手拿掉髮的照片，這類照片很容易被認定誇張、易誤解。</li>
+      <li>多放生活感的照片：浴室、梳妝台、洗完頭的髮型、手拿產品的樣子。</li>
+    </ul>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>發文前 30 秒檢查</h2>
+    <div class="ck" id="ck">
+      <label class="check"><input type="checkbox"><span>沒有寫到治療、改善疾病、取代藥物</span></label>
+      <label class="check"><input type="checkbox"><span>沒有寫保證、立即見效、變白幾度這類數字和保證</span></label>
+      <label class="check"><input type="checkbox"><span>寫的是我或顧客的真實感受和生活習慣</span></label>
+      <label class="check"><input type="checkbox"><span>顧客已同意，臉、名字、頭像都遮好了</span></label>
+    </div>
+    <div class="ckdone" id="ckdone">都勾好了，可以安心發文 ✓</div>
+    <p class="small muted" style="margin-top:16px">這頁是團隊內部提醒，以衛福部最新公告和公司規範為準。不確定能不能寫，先問皇家再發。</p>
+  </div></div>
+</section>
+
+<!-- 皇家後台 -->
+<section class="view" id="v-admin"><div class="wrap band">
+  <h2>皇家後台</h2>
+  <div id="adLogin" class="form">
+    <p class="muted">輸入皇家密碼。</p>
+    <input type="password" id="adPass" placeholder="密碼">
+    <div style="margin-top:12px"><button class="btn" id="adBtn" type="button">進入</button></div>
+  </div>
+  <div id="adBox" hidden>
+    <div class="tabs" id="adTabs"><button data-t="review" class="on">待審核</button><button data-t="all">全部投稿</button><button data-t="reward">活動獎勵</button><button data-t="set">設定</button></div>
+    <div id="adBody"></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">絕美團隊 · 見證寶庫　<a href="#admin">皇家後台</a></div></footer>
+
+<nav class="bnav" id="bnav"><div class="row">
+  <a href="#home" data-v="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg>首頁</a>
+  <a href="#library" data-v="library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>素材庫</a>
+  <a href="#submit" data-v="submit" class="plus"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:20px;height:20px"><path d="M12 5v14M5 12h14"/></svg></span>投稿</a>
+  <a href="#me" data-v="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1s6 1 6 1zm0 0c2-4 6-4 6-1s-6 1-6 1z"/></svg>我的</a>
+  <a href="#rules" data-v="rules"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>合規</a>
+</div></nav>
+
+<div class="ov" id="ov"><div class="dlg" id="dlg"></div></div>
+<div class="toast" id="toast"></div>
+<div class="cele" id="cele"><div class="cele-box" id="celeBox"></div></div><div class="confetti" id="confetti"></div>
+
+<script>
+{
+/* ======== 設定：部署 Apps Script 後，把網址貼在這裡 ======== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbxY__3qYr5UoDic8vQIz5UceYYYOaoekJBl0prS9nTtAnxiidkF1Z8494vLsSkVvqsD/exec';
+
+const RED = ['治療','治癒','紅腫','修復再生','再生','淡化','外用藥','毛囊','毛鱗片','去屑','頭皮屑','稀疏','髮量稀少','光禿禿','光溜溜','毛髮生長','頭髮變多','毛髮增多','水腫','橘皮','瘦臉','瘦腿','除紋','天見效','循環','脫髮','掉髮','落髮','減少脫髮','刺激新生','頭皮發炎','脂漏性','醫學治療','傷口','癒合','醫師代言','醫生代言','代言','根治','療效','痊癒','藥物','停藥','處方','醫生推薦','醫師推薦','醫生說','消炎','止癢','殺菌','抗菌','保證','立即見效','馬上見效','速效','疾病','生髮','長出新頭髮','長頭髮','增髮','毛囊再生','禿','雄性禿','白髮變黑','掉髮都好了','不會再掉髮','除疤','去疤','妊娠紋','肥胖紋','濕疹','異位性','皮膚炎','紅腫','發炎','過敏','美白','淡斑','去斑','除皺','抗皺','回春','逆齡','比醫美','減肥','瘦身','燃脂'];
+const RED_RE = [/(瘦|掉|少|減|白)了?\s*\d+(\.\d+)?\s*(公斤|kg|斤|公分|cm|度|階)/i, /100\s*%/];
+const TAGS = ['上班族','媽媽','家人','油性頭皮','乾性頭皮','混合性頭皮','中性頭皮','乾燥肌','孕哺期','熬夜族','早晨','睡前','洗澡後','換季','出差旅行','回購','送禮','新手'];
+const CONCERNS = {'怕油膩':'擔心擦油會黏黏的','怕香味不喜歡':'擔心香味太濃或不合自己喜歡的味道','怕麻煩':'覺得保養多一個步驟很麻煩','覺得貴':'猶豫到底值不值得','怕持續不了':'怕自己三分鐘熱度','第一次很猶豫':'第一次買總是會猶豫'};
+const PROMPTS = ['原本的我…','開始用的契機是…','用了一陣子，我發現…','我最喜歡的用法是…','它的香味讓我…','顧客跟我說…','家人用了之後說…','想推薦給…'];
+const SWAPS = {
+  '小白瓶':[
+    ['擦了妊娠紋、肥胖紋都消失了','孕期每天洗完澡擦一圈，是我和寶寶的固定時間'],
+    ['改善橘皮 18.2%，還能消水腫','洗完澡從頭擦到腳，30 秒就吸收，一點都不黏'],
+    ['消炎抗菌，有藥物的效果','秋冬乾燥的時候擦一點，摸起來好舒服'],
+    ['4 天見效，比醫美還有效','法國調香世家的香味，後調是我最愛的木質香']],
+  '法樂蓬':[
+    ['掉髮變少，還長出新頭髮','頭髮呈現蓬鬆感，洗完心情很好'],
+    ['去屑止癢，改善異位性皮膚炎','洗完頭皮清涼舒爽，舒緩因乾燥引起的頭皮癢'],
+    ['4 週減少脫髮 54%','養髮原液變成我早晚的固定步驟，頭髮柔順又好梳理'],
+    ['醫生代言，保證不會禿','台灣養髮權威醫師研發監製，強健髮根、活化頭皮']]
+};
+const DEMO = !API_URL;
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ls = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const ss = {get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+const ym = (d=new Date()) => new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit'}).format(d).slice(0,7);
+const fmtDate = iso => { const d = new Date(iso); return isNaN(d) ? '' : new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric'}).format(d); };
+const dTW = iso => { const d = new Date(iso); return isNaN(d) ? '' : new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(d); };
+const inP = (s, r) => { const d = dTW(s.createdAt); return d >= r.start && d <= r.end; };
+const md = ymd => { const x = String(ymd || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return x ? (+x[2]) + '/' + (+x[3]) : ''; };
+const periodTxt = r => md(r.start) + '–' + md(r.end);
+const todayTW = () => dTW(new Date().toISOString());
+const USE_GOAL = 5;
+const tiers = n => n>=5?3:n>=3?2:n>=1?1:0;
+function flagsOf(t){ const f = RED.filter(w => t.includes(w)); RED_RE.forEach(r => { const m = t.match(r); if (m) f.push(m[0]); }); return [...new Set(f)]; }
+
+/* ---------- 範例資料（預覽模式） ---------- */
+const demoPics = {};
+function demoPic(id, a, b){ demoPics[id] = 'data:image/svg+xml;utf8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="${a}"/><circle cx="300" cy="80" r="90" fill="${b}" opacity=".5"/><rect x="150" y="90" width="100" height="150" rx="18" fill="#fff" opacity=".85"/><rect x="150" y="90" width="100" height="40" rx="18" fill="${b}"/><text x="200" y="285" font-size="16" text-anchor="middle" fill="#fff" font-family="sans-serif">範例照片</text></svg>`); return id; }
+const now = Date.now(), m0 = ym();
+const demo = {
+  goal:100, prize:'全團累積達標，皇家加碼抽獎！', pass:'demo', rewards:{}, start:dTW(new Date(now-7*864e5).toISOString()), end:'2027-01-18',
+  stories:[
+    {id:'d1',createdAt:new Date(now-864e5).toISOString(),month:m0,name:'範例・小琪',key:'範例・小琪#1111',product:'小白瓶',kind:'自己用',tags:['上班族','洗澡後'],concerns:['怕油膩','怕持續不了'],uses:12,story:'原本的我，覺得擦油一定很黏，一直不敢試。\n開始用的契機是同事分享，她說洗完澡全身都能擦，連髮尾也可以。\n現在小白瓶放在浴室，擦完再穿衣服，變成照顧自己的固定時間。',photos:[demoPic('p1','#c9cfdc','#ffffff')],status:'approved',featured:true,flags:[]},
+    {id:'d2',createdAt:new Date(now-2*864e5).toISOString(),month:m0,name:'範例・阿蓉',key:'範例・阿蓉#2222',product:'法樂蓬',kind:'家人使用',tags:['家人','早晨'],concerns:['怕香味不喜歡'],uses:7,story:'家人用了之後說，這是他用過最喜歡的洗髮味道。\n木質調的香味不會太甜，男生用也很適合。\n現在全家洗頭都搶著用！',photos:[demoPic('p2','#c8857a','#fbeeea'),demoPic('p3','#e2a99c','#ffffff')],status:'approved',featured:false,flags:[]},
+    {id:'d3',createdAt:new Date(now-3*864e5).toISOString(),month:m0,name:'範例・小琪',key:'範例・小琪#1111',product:'法樂蓬',kind:'生活照',tags:['上班族','睡前'],concerns:['怕麻煩'],uses:4,story:'晚上洗完頭，養髮液是我睡前的最後一步。\n同事都問我最近用什麼洗髮精，香味好高級。\n我最喜歡的用法是洗完頭趁半乾的時候用。',photos:[demoPic('p4','#d59a8e','#c9cfdc')],status:'approved',featured:true,flags:[]},
+    {id:'d4',createdAt:new Date(now-4*864e5).toISOString(),month:m0,name:'範例・Mia',key:'範例・Mia#3333',product:'小白瓶',kind:'對話截圖',tags:['回購','新手'],concerns:['第一次很猶豫','覺得貴'],uses:2,story:'新手夥伴第一次被回購！\n顧客說一瓶從頭擦到腳，算一算其實很划算。\n想推薦給跟她一樣忙到忘記照顧自己的朋友。',photos:[demoPic('p5','#aab3c6','#ffffff')],status:'approved',featured:false,flags:[]},
+    {id:'d5',createdAt:new Date(now-36e5).toISOString(),month:m0,name:'範例・小安',key:'範例・小安#4444',product:'法樂蓬',kind:'自己用',tags:['換季'],concerns:[],uses:0,story:'用了一個月掉髮都好了，還長出新頭髮！\n洗完很清爽。\n推薦給頭髮扁塌的你。',photos:[demoPic('p6','#c8857a','#fbeeea')],status:'pending',featured:false,flags:[]},
+  ]
+};
+demo.stories[4].flags = flagsOf(demo.stories[4].story);
+const imgUrl = id => DEMO ? (demoPics[id] || '') : 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w1200';
+const fullUrl = id => DEMO ? (demoPics[id] || '#') : 'https://drive.google.com/file/d/' + encodeURIComponent(id) + '/view';
+
+const demoApi = {
+  get(p){
+    const all = demo.stories, P = {start:demo.start, end:demo.end}, pid = P.start + '~' + P.end;
+    if (p.action === 'me') {
+      const mine = all.filter(s => s.key === p.key);
+      const r = demo.rewards[pid + '|' + p.key] || {given:0,note:''};
+      return {ok:true,...P,stories:mine,reward:r};
+    }
+    if (p.action === 'admin') {
+      if (p.pass !== demo.pass) return {ok:false,error:'密碼不正確（預覽模式密碼：demo）'};
+      const mm = pid, mem = {};
+      all.filter(s => inP(s, P)).forEach(s => { const x = mem[s.key] || (mem[s.key] = {key:s.key,name:s.name,approved:0,pending:0,featured:0,usePacks:0}); if (s.status==='approved') { x.approved++; if (s.featured) x.featured++; if ((s.uses||0) >= USE_GOAL) x.usePacks++; } else if (s.status==='pending') x.pending++; });
+      const members = Object.values(mem).map(x => { const r = demo.rewards[mm+'|'+x.key] || {}; return {...x, tierPacks:tiers(x.approved), earned:tiers(x.approved)+x.usePacks, tickets:(x.approved>=5?1:0)+x.featured, given:r.given||0, note:r.note||''}; });
+      return {ok:true,...P,stories:all,members,settings:{goal:demo.goal,prize:demo.prize,...P}};
+    }
+    const ok = all.filter(s => s.status === 'approved'), tm = ok.filter(s => inP(s, P));
+    return {ok:true,...P,goal:demo.goal,prize:demo.prize,progress:tm.length + 34,contributors:new Set(tm.map(s=>s.key)).size + 17,stories:ok};
+  },
+  post(b){
+    if (b.action === 'submit') {
+      const id = 'n' + Math.random().toString(36).slice(2,8);
+      const photos = b.photos.map((d,i) => { const pid = id + i; demoPics[pid] = d; return pid; });
+      const key = b.name+'#'+b.tail;
+      demo.stories.unshift({id,createdAt:new Date().toISOString(),month:ym(),name:b.name,key,product:b.product,kind:b.kind,tags:b.tags,concerns:b.concerns,story:b.story,photos,status:'pending',featured:false,flags:b.flags,uses:0});
+      return {ok:true,id,seq:demo.stories.length + 120,mine:demo.stories.filter(s => s.key === key && inP(s, demo)).length};
+    }
+    if (b.action === 'use') { const s = demo.stories.find(x => x.id === b.id); if (!s) return {ok:false,error:'找不到'}; if (b.key && b.key === s.key) return {ok:true,uses:s.uses||0,self:true}; s.uses = (s.uses||0) + 1; return {ok:true,uses:s.uses};
+    }
+    if (b.pass !== demo.pass) return {ok:false,error:'密碼不正確'};
+    if (b.action === 'review') { const s = demo.stories.find(x => x.id === b.id); if (b.status) s.status = b.status; if (typeof b.featured === 'boolean') s.featured = b.featured; if (b.note != null) s.reviewNote = b.note; return {ok:true}; }
+    if (b.action === 'reward') { demo.rewards[demo.start+'~'+demo.end+'|'+b.key] = {given:+b.given||0,note:b.note||''}; return {ok:true}; }
+    if (b.action === 'settings') { if (b.goal) demo.goal = +b.goal; if (b.prize != null) demo.prize = b.prize; if (b.start) demo.start = b.start; if (b.end) demo.end = b.end; return {ok:true}; }
+  }
+};
+async function apiGet(p){
+  if (DEMO) { await new Promise(r => setTimeout(r, 250)); return JSON.parse(JSON.stringify(demoApi.get(p))); }
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 20000);
+  try { const r = await fetch(API_URL + '?' + new URLSearchParams(p), {signal:ctl.signal}); return await r.json(); }
+  catch(e){ return {ok:false,error:'連不上寶庫，請檢查網路後再試一次'}; } finally { clearTimeout(t); }
+}
+async function apiPost(b){
+  if (DEMO) { await new Promise(r => setTimeout(r, 500)); return demoApi.post(b); }
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 90000);
+  try { const r = await fetch(API_URL, {method:'POST',body:JSON.stringify(b),signal:ctl.signal}); return await r.json(); }
+  catch(e){ return {ok:false,error:'送出失敗，請檢查網路後再試一次'}; } finally { clearTimeout(t); }
+}
+
+/* ---------- 共用 UI ---------- */
+let toastT;
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2200); }
+function dialog(html, btns){
+  return new Promise(res => {
+    $('#dlg').innerHTML = html + '<div class="acts" style="margin-top:16px">' + btns.map((b,i) => `<button class="btn sm ${b.cls||''}" data-i="${i}" type="button">${esc(b.t)}</button>`).join('') + '</div>';
+    $('#ov').classList.add('on');
+    $('#dlg').querySelectorAll('[data-i]').forEach(el => el.onclick = () => { $('#ov').classList.remove('on'); res(btns[+el.dataset.i].v); });
+  });
+}
+async function copyText(t){
+  try { await navigator.clipboard.writeText(t); toast('文案已複製'); }
+  catch(e){ await dialog('<h3>手動複製</h3><p class="small muted">長按下面的文字全選後複製。</p><textarea readonly style="min-height:160px">' + esc(t) + '</textarea>', [{t:'好',v:1}]); }
+}
+
+/* ---------- 路由 ---------- */
+const VIEWS = ['home','submit','library','me','rules','admin'];
+function route(){
+  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
+  VIEWS.forEach(x => $('#v-' + x).classList.toggle('on', x === v));
+  document.querySelectorAll('#dnav a,#bnav a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
+  if (v === 'me') autoMe();
+  if (v === 'admin' && ss.get('jmPass') && !adState.data) adLoad(ss.get('jmPass'));
+  window.scrollTo(0, 0);
+}
+
+/* ---------- 首頁＋素材庫資料 ---------- */
+let LIST = null;
+async function loadList(){
+  const r = await apiGet({action:'list'});
+  if (!r.ok) { $('#wall').innerHTML = `<div class="empty">${esc(r.error)}</div>`; $('#lib').innerHTML = `<div class="empty">${esc(r.error)}</div>`; return; }
+  LIST = r; renderHome(); renderLib();
+}
+function renderHome(){
+  const r = LIST, ended = todayTW() > r.end;
+  $('#hPeriod').textContent = periodTxt(r); $('#tPeriod').textContent = periodTxt(r);
+  $('#hProg').textContent = r.progress; $('#hGoal').textContent = r.goal;
+  $('#hPrize').textContent = r.progress >= r.goal ? '達標了！謝謝大家，皇家加碼抽獎準備中' : ended ? '這次活動已經結束，謝謝大家的分享 🤍' : (r.prize || '全團達標加碼抽獎');
+  const tm = r.stories.filter(s => inP(s, r));
+  const p1 = r.stories.filter(s => s.product === '小白瓶').length, p2 = r.stories.filter(s => s.product === '法樂蓬').length;
+  $('#hP1').textContent = p1; $('#hP2').textContent = p2;
+  $('#hPeople').textContent = r.contributors ? `${r.contributors} 位夥伴參與` : '';
+  const pct = Math.min(1, r.progress / (r.goal || 100)), H = 196, top = 240;
+  const c1 = tm.filter(s => s.product === '法樂蓬').length, tot = tm.length || 1;
+  const hAll = H * pct, hCocoa = hAll * (tm.length ? c1 / tot : .5);
+  requestAnimationFrame(() => {
+    $('#jarCocoa').setAttribute('y', top - hCocoa); $('#jarCocoa').setAttribute('height', hCocoa);
+    $('#jarPurple').setAttribute('y', top - hAll); $('#jarPurple').setAttribute('height', hAll - hCocoa);
+  });
+  $('#wall').innerHTML = tm.length ? tm.slice(0, 12).map(s => `<div class="thank"><div class="meta"><span class="who" style="color:var(--ink)">${esc(s.name)}</span><span class="chip p-${esc(s.product)}">${esc(s.product)}</span><span>${esc(fmtDate(s.createdAt))}</span></div><div class="small" style="margin-top:6px">${esc(s.story.replace(/\s+/g,' ').slice(0, 42))}${s.story.length > 42 ? '…' : ''}</div></div>`).join('')
+    : '<div class="empty">這次活動還沒有故事，成為第一個放進寶庫的人吧！</div>';
+}
+
+/* ---------- 素材庫 ---------- */
+const lf = {q:'', prod:'', tag:'', con:''};
+$('#lCon').innerHTML = ['全部', ...Object.keys(CONCERNS)].map((t,i) => `<button type="button" data-v="${i ? esc(t) : ''}" class="${i ? '' : 'on'}">${esc(t)}</button>`).join('');
+$('#lCon').onclick = e => { const b = e.target.closest('button'); if (!b) return; lf.con = b.dataset.v; $('#lCon').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); renderLib(); };
+$('#lTags').innerHTML = ['全部標籤', ...TAGS].map((t,i) => `<button type="button" data-v="${i ? esc(t) : ''}" class="${i ? '' : 'on'}">${esc(t)}</button>`).join('');
+$('#lTags').onclick = e => { const b = e.target.closest('button'); if (!b) return; lf.tag = b.dataset.v; $('#lTags').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); renderLib(); };
+$('#lProd').onclick = e => { const b = e.target.closest('button'); if (!b) return; lf.prod = b.dataset.v; $('#lProd').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); renderLib(); };
+let qT; $('#lQ').oninput = e => { clearTimeout(qT); qT = setTimeout(() => { lf.q = e.target.value.trim(); renderLib(); }, 200); };
+function renderLib(){
+  if (!LIST) return;
+  let a = LIST.stories.slice();
+  if (lf.prod === '★') a = a.filter(s => s.featured); else if (lf.prod) a = a.filter(s => s.product === lf.prod);
+  if (lf.tag) a = a.filter(s => s.tags.includes(lf.tag));
+  if (lf.con) a = a.filter(s => (s.concerns || []).includes(lf.con));
+  if (lf.q) a = a.filter(s => (s.story + s.name + s.tags.join('') + s.kind).includes(lf.q));
+  a.sort((x,y) => (y.featured - x.featured) || (y.createdAt > x.createdAt ? 1 : -1));
+  $('#lCount').textContent = `共 ${a.length} 則`;
+  $('#lib').innerHTML = a.length ? a.map(s => `<article class="sc">
+    <div class="strip">${s.photos.map(p => `<a href="${esc(fullUrl(p))}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(imgUrl(p))}" alt="${esc(s.product)}分享照片"></a>`).join('')}</div>
+    ${s.photos.length > 1 ? `<div class="npic">共 ${s.photos.length} 張，左右滑動</div>` : ''}
+    <div class="body">
+      <div class="meta">${s.featured ? '<span class="chip star">★ 皇家精選</span>' : ''}<span class="chip p-${esc(s.product)}">${esc(s.product)}</span><span>${esc(s.kind)}</span><span>· ${esc(s.name)}</span><span>· ${esc(fmtDate(s.createdAt))}</span></div>
+      <div class="story clamp">${esc(s.story)}</div>
+      <button class="more" type="button" data-more>展開全文</button>
+      <div class="meta">${s.tags.map(t => '#' + esc(t)).join(' ')}${(s.concerns || []).map(c => ` <span class="chip concern">解：${esc(c)}</span>`).join('')}</div>
+      <div class="uses" data-uses="${esc(s.id)}">${s.uses ? `已幫 ${s.uses} 位夥伴發文` : '還沒有人用過，當第一個吧'}</div>
+      <div class="acts"><button class="btn sm" type="button" data-copy="${esc(s.id)}">複製文案</button><button class="btn sm ghost" style="color:var(--purple)" type="button" data-tpl="${esc(s.id)}">套用發文模板</button></div>
+    </div></article>`).join('') : '<div class="empty">沒有符合的素材，換個條件試試。</div>';
+}
+$('#lib').onclick = e => {
+  const c = e.target.closest('[data-copy]'); if (c) { const s = LIST.stories.find(x => x.id === c.dataset.copy); if (s) { copyText(s.story); markUse(s); } return; }
+  const tp = e.target.closest('[data-tpl]'); if (tp) { const s = LIST.stories.find(x => x.id === tp.dataset.tpl); if (s) openTpl(s); return; }
+  const m = e.target.closest('[data-more]'); if (m) { const st = m.previousElementSibling; st.classList.toggle('clamp'); m.textContent = st.classList.contains('clamp') ? '展開全文' : '收合'; }
+};
+
+/* ---------- 被使用次數 ---------- */
+async function markUse(s){
+  let used = {}; try { used = JSON.parse(ls.get('jmUsed') || '{}'); } catch(e) {}
+  if (used[s.id]) return;
+  used[s.id] = 1; ls.set('jmUsed', JSON.stringify(used));
+  const mk = (ls.get('jmName') && ls.get('jmTail')) ? ls.get('jmName') + '#' + ls.get('jmTail') : '';
+  const r = await apiPost({action:'use', id:s.id, key:mk});
+  if (r && r.self) return;
+  if (r && r.ok) { s.uses = r.uses; const el = document.querySelector(`[data-uses="${CSS.escape(s.id)}"]`); if (el) el.textContent = `已幫 ${s.uses} 位夥伴發文`; }
+}
+
+/* ---------- 發文模板 ---------- */
+function buildTpl(s, type){
+  const lines = s.story.split(/\n+/).map(x => x.trim()).filter(Boolean);
+  const con = (s.concerns || [])[0], aud = s.tags.find(t => ['上班族','媽媽','外食族','新手'].includes(t));
+  const end = `\n\n#絕美團隊 #${s.product}`;
+  if (type === 'story') return `分享一個最近很有感的小故事 💭\n\n${lines.join('\n')}\n\n${aud ? `如果你也是${aud}，` : ''}想多了解${s.product}，私訊我聊聊 ☺️${end}`;
+  if (type === 'ask') return `你是不是也${con ? CONCERNS[con] : '想找一個簡單又好持續的保養習慣'}？\n\n${lines.join('\n')}\n\n想知道怎麼開始，留言「${s.product}」我私訊你～${end}`;
+  const custom = s.kind === '顧客回饋' || s.kind === '對話截圖';
+  const first = lines[0] || '', rest = lines.slice(1).join('\n');
+  return custom ? `「${first.replace(/^顧客跟我說[，,:：]?/, '')}」\n收到這段話真的好開心 🥹\n\n${rest}\n\n謝謝每一位願意分享的你 🤍${end}`
+    : `朋友問我：「最近都在用什麼？」\n我說：「${s.product}啊！」\n\n${lines.join('\n')}\n\n有興趣的話，私訊我分享給你 ✨${end}`;
+}
+function openTpl(s){
+  const types = [['story','故事型'],['ask','提問型'],['talk','對話型']];
+  let cur = 'story';
+  $('#dlg').innerHTML = `<h3>套用發文模板</h3><p class="small muted" style="margin:0">選一種開頭，可以直接在下面修改。</p>
+    <div class="tpl-tabs">${types.map(([k, t]) => `<button type="button" data-k="${k}" class="${k === cur ? 'on' : ''}">${t}</button>`).join('')}</div>
+    <textarea id="tplTxt" style="min-height:240px"></textarea>
+    <p class="small muted" style="margin:8px 0 0">發文前記得對照 <a href="#rules" id="tplRules" style="color:var(--purple)">合規提醒</a>，照片別忘了一起附上。</p>
+    <div class="acts" style="margin-top:14px"><button class="btn sm ghost" type="button" id="tplClose">關閉</button><button class="btn sm" type="button" id="tplCopy">複製文案</button></div>`;
+  const ta = $('#tplTxt'); ta.value = buildTpl(s, cur);
+  $('#dlg').querySelector('.tpl-tabs').onclick = e => { const b = e.target.closest('button'); if (!b) return; cur = b.dataset.k; $('#dlg').querySelectorAll('.tpl-tabs button').forEach(x => x.classList.toggle('on', x === b)); ta.value = buildTpl(s, cur); };
+  const close = () => $('#ov').classList.remove('on');
+  $('#tplClose').onclick = close; $('#tplRules').onclick = close;
+  $('#tplCopy').onclick = async () => { const f = flagsOf(ta.value); await copyText(ta.value); markUse(s); if (f.length) toast('提醒：文案裡有「' + f[0] + '」，發文前再確認一下'); };
+  $('#ov').classList.add('on');
+}
+
+/* ---------- 投稿感謝卡 ---------- */
+async function makeCard(o){
+  try { await document.fonts.ready; } catch(e) {}
+  const W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d'), F = '"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+  const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#4b5746'); g.addColorStop(1, '#6b7a62'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  x.fillStyle = 'rgba(211,223,198,.14)'; x.beginPath(); x.arc(900, 260, 360, 0, 7); x.fill(); x.beginPath(); x.arc(120, 1650, 300, 0, 7); x.fill();
+  x.fillStyle = '#e6eedc'; [[160,300,6],[930,720,5],[110,980,4],[980,1300,6],[560,180,4]].forEach(([a,b,r]) => { x.beginPath(); x.arc(a, b, r, 0, 7); x.fill(); });
+  // 瓶子
+  const jx = 390, jy = 470, jw = 300;
+  x.fillStyle = '#d3dfc6'; x.beginPath(); x.roundRect(jx + 40, jy - 46, jw - 80, 52, 14); x.fill();
+  x.save(); x.beginPath(); x.roundRect(jx, jy, jw, 400, 60); x.clip();
+  x.fillStyle = 'rgba(255,255,255,.08)'; x.fillRect(jx, jy, jw, 400);
+  x.fillStyle = o.product === '法樂蓬' ? '#d08a7e' : '#eef1f7'; x.fillRect(jx, jy + 170, jw, 230);
+  x.fillStyle = o.product === '法樂蓬' ? '#eef1f7' : '#d08a7e'; x.fillRect(jx, jy + 300, jw, 100);
+  x.restore(); x.strokeStyle = 'rgba(255,255,255,.6)'; x.lineWidth = 6; x.beginPath(); x.roundRect(jx, jy, jw, 400, 60); x.stroke();
+  x.fillStyle = '#fff'; x.beginPath(); x.arc(jx + jw / 2, jy + 120, 26, 0, 7); x.fill();
+  x.textAlign = 'center'; x.fillStyle = '#e4e9dc'; x.font = `500 44px ${F}`; x.fillText('我為絕美見證寶庫', W / 2, 1040);
+  { const f1 = `900 64px ${F}`, f2 = `900 150px ${F}`, t1 = '貢獻了第 ', t2 = String(o.seq), t3 = ' 則故事';
+    x.font = f1; const w1 = x.measureText(t1).width, w3 = x.measureText(t3).width; x.font = f2; const w2 = x.measureText(t2).width;
+    let cx = W / 2 - (w1 + w2 + w3) / 2; x.textAlign = 'left';
+    x.font = f1; x.fillStyle = '#fff'; x.fillText(t1, cx, 1200); cx += w1;
+    x.font = f2; x.fillStyle = '#e6eedc'; x.fillText(t2, cx, 1215); cx += w2;
+    x.font = f1; x.fillStyle = '#fff'; x.fillText(t3, cx, 1200); x.textAlign = 'center'; }
+  x.fillStyle = '#fff'; x.font = `700 56px ${F}`; x.fillText(o.name, W / 2, 1340);
+  const tag = o.product + (o.mine ? `・這次活動第 ${o.mine} 則` : ''); x.font = `500 40px ${F}`;
+  const tw = x.measureText(tag).width + 70; x.fillStyle = 'rgba(255,255,255,.14)'; x.beginPath(); x.roundRect(W / 2 - tw / 2, 1390, tw, 76, 38); x.fill();
+  x.fillStyle = '#fff'; x.fillText(tag, W / 2, 1442);
+  x.fillStyle = '#e4e9dc'; x.font = `500 42px ${F}`; x.fillText('每一則真實分享，都是團隊的底氣', W / 2, 1600);
+  x.font = `500 34px ${F}`; x.fillStyle = 'rgba(228,233,220,.8)'; x.fillText('絕美團隊 · ' + new Intl.DateTimeFormat('zh-TW', {timeZone:'Asia/Taipei', year:'numeric', month:'numeric', day:'numeric'}).format(new Date()), W / 2, 1780);
+  return c.toDataURL('image/png');
+}
+
+/* ---------- 投稿 ---------- */
+const sub = {prod:'', kind:'', tags:new Set(), cons:new Set(), photos:[]};
+$('#sCon').innerHTML = Object.keys(CONCERNS).map(t => `<button type="button" data-v="${esc(t)}">${esc(t)}</button>`).join('');
+$('#sCon').onclick = e => { const b = e.target.closest('button'); if (!b) return; const v = b.dataset.v; sub.cons.has(v) ? sub.cons.delete(v) : sub.cons.add(v); b.classList.toggle('on'); };
+$('#sName').value = ls.get('jmName') || ''; $('#sTail').value = ls.get('jmTail') || '';
+$('#prompts').innerHTML = PROMPTS.map(p => `<button type="button">${esc(p)}</button>`).join('');
+$('#prompts').onclick = e => { const b = e.target.closest('button'); if (!b) return; const ta = $('#sStory'); ta.value += (ta.value && !ta.value.endsWith('\n') ? '\n' : '') + b.textContent; ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); onStory(); };
+$('#sTags').innerHTML = TAGS.map(t => `<button type="button" data-v="${esc(t)}">${esc(t)}</button>`).join('');
+$('#sTags').onclick = e => { const b = e.target.closest('button'); if (!b) return; const v = b.dataset.v; sub.tags.has(v) ? sub.tags.delete(v) : sub.tags.add(v); b.classList.toggle('on'); };
+function segPick(id, key, after){ $(id).onclick = e => { const b = e.target.closest('button'); if (!b) return; sub[key] = b.dataset.v; $(id).querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); after && after(); }; }
+segPick('#sProd', 'prod');
+segPick('#sKind', 'kind', () => { $('#consentText').textContent = sub.kind === '家人使用' ? '我已取得家人同意，並遮住了臉和名字；同意團隊夥伴使用這則分享發文。' : (sub.kind === '顧客回饋' || sub.kind === '對話截圖') ? '我已取得顧客同意，並遮住了臉、名字和頭像；同意團隊夥伴使用這則分享發文。' : '我同意團隊夥伴使用這則分享發文。'; });
+function onStory(){
+  const t = $('#sStory').value; $('#sCount').textContent = t.length + ' 字';
+  const f = flagsOf(t), fb = $('#sFlag');
+  fb.classList.toggle('on', f.length > 0);
+  fb.innerHTML = f.length ? `偵測到可能違規的寫法：<b>${f.map(esc).join('、')}</b><br>建議改寫成個人感受或生活習慣，<a href="#rules" style="color:inherit">看對照表</a>。` : '';
+}
+$('#sStory').oninput = onStory;
+async function compress(file){
+  const url = URL.createObjectURL(file);
+  try {
+    const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = url; });
+    const s = Math.min(1, 1280 / Math.max(img.naturalWidth, img.naturalHeight));
+    const c = document.createElement('canvas'); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+    const x = c.getContext('2d'); x.drawImage(img, 0, 0, c.width, c.height);
+    // 浮水印：右下角「絕美團隊」＋ 淡淡的斜向重複字
+    const u = Math.max(c.width, c.height) / 1280, F = '"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+    x.save(); x.translate(c.width / 2, c.height / 2); x.rotate(-Math.PI / 7);
+    x.font = `700 ${Math.round(34 * u)}px ${F}`; x.fillStyle = 'rgba(255,255,255,.16)'; x.textAlign = 'center';
+    const step = 260 * u, span = Math.hypot(c.width, c.height);
+    for (let yy = -span / 2; yy < span / 2; yy += step) for (let xx = -span / 2; xx < span / 2; xx += step * 1.6) x.fillText('絕美團隊', xx + ((yy / step) % 2 ? step * .8 : 0), yy);
+    x.restore();
+    const label = '絕美團隊 · 見證寶庫', fs = Math.round(26 * u); x.font = `700 ${fs}px ${F}`;
+    const tw = x.measureText(label).width, pad = 14 * u, bx = c.width - tw - pad * 3, by = c.height - fs - pad * 3;
+    x.fillStyle = 'rgba(55,64,50,.6)'; x.beginPath(); x.roundRect(bx, by, tw + pad * 2, fs + pad * 1.6, fs); x.fill();
+    x.fillStyle = '#fff'; x.textBaseline = 'middle'; x.fillText(label, bx + pad, by + (fs + pad * 1.6) / 2);
+    return c.toDataURL('image/jpeg', .82);
+  } finally { URL.revokeObjectURL(url); }
+}
+$('#sFile').onchange = async e => {
+  const files = [...e.target.files]; e.target.value = '';
+  for (const f of files) {
+    if (sub.photos.length >= 6) { toast('最多 6 張喔'); break; }
+    try { sub.photos.push(await compress(f)); } catch(err) { toast('有一張照片讀不到，換一張試試'); }
+  }
+  renderPhotos();
+};
+function renderPhotos(){
+  const box = $('#sPhotos'), add = $('#addPh');
+  box.querySelectorAll('.ph').forEach(x => x.remove());
+  sub.photos.forEach((d, i) => { const el = document.createElement('div'); el.className = 'ph'; el.innerHTML = `<img alt="照片 ${i+1}"><button type="button" aria-label="移除">×</button>`; el.querySelector('img').src = d; el.querySelector('button').onclick = () => { sub.photos.splice(i, 1); renderPhotos(); }; box.insertBefore(el, add); });
+  add.style.display = sub.photos.length >= 6 ? 'none' : '';
+}
+$('#fSub').onsubmit = async e => {
+  e.preventDefault();
+  const name = $('#sName').value.trim(), tail = $('#sTail').value.trim(), story = $('#sStory').value.trim();
+  const sentences = story.split(/[。！？!?\n]+/).filter(x => x.trim().length > 1).length;
+  const miss = !name ? '請填你的名字' : !/^\d{4}$/.test(tail) ? '手機末 4 碼要填 4 個數字' : !sub.prod ? '請選產品' : !sub.kind ? '請選這是誰的故事' : !sub.photos.length ? '至少放 1 張照片' : (sentences < 3 || story.length < 20) ? '故事至少寫 3 句喔' : !$('#sConsent').checked ? '請勾選授權' : '';
+  if (miss) { toast(miss); return; }
+  const flags = flagsOf(story);
+  if (flags.length) {
+    const go = await dialog(`<h3>這幾個詞可能會踩線</h3><p class="redwords">${flags.map(f => '<span>' + esc(f) + '</span>').join('')}</p><p class="small muted">建議改寫成感受和生活習慣，通過率比較高。也可以直接送出，皇家審核時會再幫你看。</p>`, [{t:'仍要送出',v:true,cls:'ghost'},{t:'回去修改',v:false}]);
+    if (!go) { $('#sStory').focus(); return; }
+  }
+  const btn = $('#sBtn'); btn.disabled = true; btn.textContent = '上傳中，請稍候…';
+  const r = await apiPost({action:'submit', name, tail, product:sub.prod, kind:sub.kind, tags:[...sub.tags], concerns:[...sub.cons], story, photos:sub.photos, consent:true, flags});
+  btn.disabled = false; btn.textContent = '送出投稿';
+  if (!r || !r.ok) { toast((r && r.error) || '送出失敗'); return; }
+  ls.set('jmName', name); ls.set('jmTail', tail);
+  $('#sStory').value = ''; sub.photos = []; sub.tags.clear(); $('#sConsent').checked = false; renderPhotos(); onStory();
+  const prod = sub.prod; sub.cons.clear();
+  $('#sTags').querySelectorAll('button').forEach(b => b.classList.remove('on')); $('#sCon').querySelectorAll('button').forEach(b => b.classList.remove('on'));
+  let card = ''; try { card = await makeCard({name, product:prod, seq:r.seq || '', mine:r.mine || 0}); } catch(err) {}
+  const v = await dialog(`<h3>收到了，謝謝你！</h3><p class="small">等皇家審核通過，就會出現在素材庫，也會算進你這次活動的試用包。</p>${card ? `<img class="cardimg" src="${card}" alt="投稿感謝卡"><p class="small muted" style="text-align:center;margin:0">長按圖片可以存下來，分享到限動 🤍</p><p style="text-align:center;margin:8px 0 0"><a class="small" href="${card}" download="絕美見證寶庫感謝卡.png" style="color:var(--purple)">或點這裡下載</a></p>` : ''}`, [{t:'再投一則',v:'submit',cls:'ghost'},{t:'看我的獎勵',v:'me'}]);
+  location.hash = v; if (v === 'submit') window.scrollTo(0, 0);
+};
+
+/* ---------- 我的獎勵 ---------- */
+$('#mName').value = ls.get('jmName') || ''; $('#mTail').value = ls.get('jmTail') || '';
+function autoMe(){ if ($('#mName').value && /^\d{4}$/.test($('#mTail').value)) loadMe(); }
+$('#mBtn').onclick = () => { const n = $('#mName').value.trim(), t = $('#mTail').value.trim(); if (!n || !/^\d{4}$/.test(t)) { toast('請填名字和末 4 碼'); return; } ls.set('jmName', n); ls.set('jmTail', t); loadMe(); };
+/* ---------- 得獎儀式 ---------- */
+function rewardState(r){
+  const tm = r.stories.filter(s => inP(s, r)), apS = tm.filter(s => s.status === 'approved'), ap = apS.length;
+  const featIds = apS.filter(s => s.featured).map(s => s.id), useIds = apS.filter(s => (s.uses || 0) >= USE_GOAL).map(s => s.id);
+  return {ap, featIds, useIds, tickets:(ap >= 5 ? 1 : 0) + featIds.length, packs:tiers(ap) + useIds.length, period:r.start + '~' + r.end};
+}
+function confetti(){
+  const box = $('#confetti'), cols = ['#d9bd84','#c9d6bd','#f3e6c8','#d08a7e','#ffffff','#8fa582'];
+  box.innerHTML = Array.from({length:70}, (_, i) => `<i style="left:${Math.random()*100}%;background:${cols[i % cols.length]};animation-duration:${2 + Math.random()*2.5}s;animation-delay:${Math.random()*0.6}s;transform:rotate(${Math.random()*360}deg)"></i>`).join('');
+  setTimeout(() => { box.innerHTML = ''; }, 5500);
+}
+function celebrate(r, key, force){
+  const now = rewardState(r), sk = 'jmSeen:' + key;
+  let prev = null; try { prev = force ? null : JSON.parse(ls.get(sk) || 'null'); } catch(e) {}
+  if (!prev || prev.period !== now.period) prev = {ap:0, featIds:[], useIds:[], tickets:0, packs:0, period:now.period};
+  const tReasons = [], pReasons = [];
+  if (now.ap >= 5 && prev.ap < 5) tReasons.push('這次活動投稿滿 5 則');
+  const titleOf = id => { const s = r.stories.find(x => x.id === id); return s ? '「' + s.story.replace(/\s+/g, ' ').slice(0, 14) + '…」' : '你的故事'; };
+  now.featIds.filter(id => !prev.featIds.includes(id)).forEach(id => tReasons.push(titleOf(id) + '被選為皇家精選'));
+  if (tiers(now.ap) > tiers(prev.ap)) pReasons.push(`通過 ${now.ap} 則，達到「共 ${tiers(now.ap)} 包」`);
+  now.useIds.filter(id => !prev.useIds.includes(id)).forEach(id => pReasons.push(titleOf(id) + `被夥伴用滿 ${USE_GOAL} 次`));
+  ls.set(sk, JSON.stringify(now));
+  if (!tReasons.length && !pReasons.length) return;
+  const name = esc($('#mName').value.trim() || ls.get('jmName') || '');
+  const newT = now.tickets - prev.tickets, newP = now.packs - prev.packs;
+  $('#celeBox').innerHTML = `<h3>${tReasons.length ? '恭喜你獲得抽獎券！' : '恭喜你多拿到試用包！'}</h3><p>${name ? name + '，' : ''}謝謝你的分享讓團隊更有底氣</p>
+    ${tReasons.length ? `<div class="ticket"><div class="t1">絕美見證寶庫</div><div class="t2">皇家驚喜禮抽獎券 ×${Math.max(1, newT)}</div><div class="small">目前共 ${now.tickets} 張・活動結束抽出 6 份皇家驚喜禮</div><div class="t3">${tReasons.map(t => `<div>✓ ${esc(t)}</div>`).join('')}</div></div>` : ''}
+    ${pReasons.length ? `<div class="ticket pack"><div class="t1">試用包</div><div class="t2">＋${Math.max(1, newP)} 包</div><div class="small">目前共 ${now.packs} 包・由皇家安排發放</div><div class="t3">${pReasons.map(t => `<div>✓ ${esc(t)}</div>`).join('')}</div></div>` : ''}
+    <button class="btn light" type="button" id="celeOk">收下了 🤍</button>`;
+  $('#cele').classList.add('on'); confetti();
+  $('#celeOk').onclick = () => { $('#cele').classList.remove('on'); $('#confetti').innerHTML = ''; };
+}
+async function silentCheck(){
+  const n = ls.get('jmName'), t = ls.get('jmTail');
+  if (!n || !/^\d{4}$/.test(t || '') || location.hash === '#me' || location.hash === '#admin') return;
+  const r = await apiGet({action:'me', key:n + '#' + t});
+  if (r && r.ok) celebrate(r, n + '#' + t);
+}
+
+async function loadMe(){
+  const n = $('#mName').value.trim(), t = $('#mTail').value.trim(), box = $('#meBox');
+  box.hidden = false; box.innerHTML = '<div class="loading">載入中…</div>';
+  const r = await apiGet({action:'me', key:n + '#' + t});
+  if (!r.ok) { box.innerHTML = `<div class="empty">${esc(r.error)}</div>`; return; }
+  $('#meLogin').hidden = true;
+  const tm = r.stories.filter(s => inP(s, r));
+  const apS = tm.filter(s => s.status === 'approved'), ap = apS.length, pe = tm.filter(s => s.status === 'pending').length;
+  const usePacks = apS.filter(s => (s.uses || 0) >= USE_GOAL).length, featured = apS.filter(s => s.featured).length;
+  const earned = tiers(ap) + usePacks, tickets = (ap >= 5 ? 1 : 0) + featured;
+  const next = ap < 1 ? 1 - ap : ap < 3 ? 3 - ap : ap < 5 ? 5 - ap : 0;
+  const step = (k, lab) => `<div class="step ${ap >= k ? 'on' : ''}"><i>${k}</i>${lab}</div>`;
+  box.innerHTML = `
+    <p><b>${esc(n)}</b>，這是你這次活動（${esc(periodTxt(r))}）的紀錄 <button class="more" type="button" id="meSwitch">（不是你？）</button></p>
+    <div class="stats"><div class="stat"><b>${ap}</b><span class="small">已通過</span></div><div class="stat"><b>${earned}</b><span class="small">可得試用包</span></div><div class="stat"><b>${tickets}</b><span class="small">抽獎券</span></div></div>
+    ${pe ? `<p class="small muted">另有 ${pe} 則審核中</p>` : ""}
+    <p class="small muted" style="margin:0">試用包：通過級距 ${tiers(ap)} 包${usePacks ? `＋被用滿 ${USE_GOAL} 次 ${usePacks} 包` : ""}；抽獎券：${ap >= 5 ? "滿 5 則 1 張" : "滿 5 則得 1 張"}${featured ? `＋精選 ${featured} 張` : ""}</p>
+    ${(() => { const u = r.stories.reduce((a, s) => a + (s.uses || 0), 0); return u ? `<p class="uses" style="font-size:16px">你的故事已經幫夥伴發文 ${u} 次，謝謝你 🤍</p>` : ''; })()}
+    <div class="ladder">${step(1,'1 包')}<div class="bar ${ap>=3?'on':''}"></div>${step(3,'共 2 包')}<div class="bar ${ap>=5?'on':''}"></div>${step(5,'共 3 包＋抽獎券')}</div>
+    <p class="small muted" style="text-align:center">${next ? `再 ${next} 則通過，就能多拿 1 包${ap >= 3 ? '＋抽獎券' : ''}` : '級距已經拿滿了！故事被夥伴用滿 5 次、被選為精選，還能再拿'}</p>
+    <div class="giftbox"><h3 style="margin-bottom:4px">皇家發放紀錄</h3>
+      <p style="margin:0">${r.reward.given ? `已安排 <b>${r.reward.given}</b> 包` : '還沒發放，皇家會統一安排'}</p>
+      ${r.reward.note ? `<p class="small" style="margin:6px 0 0">皇家留言：${esc(r.reward.note)}</p>` : ''}
+      <p class="small muted" style="margin:6px 0 0">試用包的品項和數量由皇家安排。</p></div>
+    <h3>我投過的故事</h3>
+    <div class="mylist">${r.stories.length ? r.stories.map(s => `<div class="myrow"><img src="${esc(imgUrl(s.photos[0]))}" alt=""><div><div class="meta"><span class="st st-${esc(s.status)}">${({pending:'審核中',approved:'已通過',rejected:'需修改'})[s.status] || ''}</span><span class="chip p-${esc(s.product)}">${esc(s.product)}</span><span>${esc(fmtDate(s.createdAt))}</span>${s.featured ? '<span class="chip star">★ 精選</span>' : ''}${s.status === 'approved' ? `<span class="uses">${(s.uses||0) >= USE_GOAL ? `被用 ${s.uses} 次・已得 1 包` : `被用 ${s.uses||0}/${USE_GOAL} 次`}</span>` : ''}</div><div class="small" style="margin-top:4px">${esc(s.story.replace(/\s+/g,' ').slice(0,50))}…</div>${s.status === 'rejected' && s.reviewNote ? `<div class="small" style="color:var(--warn);margin-top:4px">皇家建議：${esc(s.reviewNote)}</div>` : ''}</div></div>`).join('') : '<div class="empty">還沒有投稿，<a href="#submit" style="color:var(--purple)">現在投第一則</a></div>'}</div>`;
+  $('#meSwitch').onclick = () => { $('#meLogin').hidden = false; box.hidden = true; };
+  celebrate(r, n + '#' + t);
+}
+
+/* ---------- 合規頁 ---------- */
+$('#redwords').innerHTML = ['治療','療效','醫生推薦','消炎','止癢','殺菌','保證','立即見效','生髮','長出新頭髮','增髮','毛囊再生','雄性禿','不會再掉髮','除疤','妊娠紋','濕疹','異位性皮膚炎','紅腫','過敏','美白','除皺','逆齡','比醫美','變白 X 度','100%'].map(w => `<span>${esc(w)}</span>`).join('');
+$('#swaps').innerHTML = Object.entries(SWAPS).map(([p, rows]) => `<div class="prodh"><i style="background:${p === '小白瓶' ? '#9aa6c2' : 'var(--cocoa)'}"></i><h3 style="margin:0">${esc(p)}</h3></div><div class="swap">${rows.map(([x, o]) => `<div class="sw"><div class="x"><b>✕ 別這樣寫</b>${esc(x)}</div><div class="o"><b>○ 改成這樣</b>${esc(o)}</div></div>`).join('')}</div>`).join('');
+$('#okwords').innerHTML = ['養髮／強健髮根','回復頭髮青春','強韌頭髮','使頭髮柔順富有彈性','使濃密、粗硬之毛髮更柔軟，易於梳理','滋潤／調理／活化／活絡／舒緩／強化滋養髮根、頭皮、頭髮、毛髮、髮質','防止髮絲分叉、斷裂','去除多餘油脂、控油','改善（解決）油膩扁塌、出油','清潔毛髮頭皮髒汙、清潔毛孔髒汙','頭髮呈現豐厚感、豐盈感、蓬鬆感、空氣感、輕盈感（非指增加髮量）','回復年輕光采、透亮光澤、迷人光彩、清新、亮麗、自然光彩','補充（保持）頭髮水分、油分','保濕、護色、增添髮色光澤','改善（修護）毛躁、乾燥髮質','防止（去除）頭皮頭髮之汗臭、異味、不良氣味','保持（維護）頭皮頭髮的健康','減緩（舒緩）因乾燥引起的頭皮癢、頭皮敏感、頭皮泛紅','頭皮清涼舒爽感','使秀髮氣味芳香','使用時散發淡淡○○○香氣，可舒緩您的壓力','讓頭髮易於梳理'].map(w => `<span>${esc(w)}</span>`).join('');
+$('#ck').onchange = () => { const all = [...$('#ck').querySelectorAll('input')]; $('#ckdone').classList.toggle('on', all.every(i => i.checked)); };
+
+/* ---------- 皇家後台 ---------- */
+const adState = {data:null, tab:'review'};
+$('#adBtn').onclick = () => { const p = $('#adPass').value; if (p) adLoad(p); };
+$('#adPass').onkeydown = e => { if (e.key === 'Enter') $('#adBtn').click(); };
+async function adLoad(pass){
+  $('#adBody').innerHTML = '<div class="loading">載入中…</div>';
+  const r = await apiGet({action:'admin', pass});
+  if (!r.ok) { toast(r.error); ss.set('jmPass', ''); $('#adLogin').hidden = false; $('#adBox').hidden = true; return; }
+  ss.set('jmPass', pass); adState.data = r; $('#adLogin').hidden = true; $('#adBox').hidden = false; adRender();
+}
+$('#adTabs').onclick = e => { const b = e.target.closest('button'); if (!b) return; adState.tab = b.dataset.t; $('#adTabs').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); adRender(); };
+function rvCard(s){
+  return `<div class="rv" data-id="${esc(s.id)}">
+    <div class="meta"><span class="st st-${esc(s.status)}">${({pending:'待審核',approved:'已通過',rejected:'已退回'})[s.status] || ''}</span>${s.featured ? '<span class="chip star">★ 精選</span>' : ''}<span class="chip p-${esc(s.product)}">${esc(s.product)}</span><span>${esc(s.kind)}</span><span>· <b style="color:var(--ink)">${esc(s.name)}</b></span><span>· ${esc(fmtDate(s.createdAt))}</span></div>
+    <div class="rvph">${s.photos.map(p => `<a href="${esc(fullUrl(p))}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(imgUrl(p))}" alt=""></a>`).join('')}</div>
+    <div class="story">${esc(s.story)}</div>
+    ${s.flags && s.flags.length ? `<div class="flagchips" style="margin-top:8px"><span style="background:none;padding:0">偵測到：</span>${s.flags.map(f => '<span>' + esc(f) + '</span>').join('')}</div>` : ''}
+    <div class="meta" style="margin-top:6px">${s.tags.map(t => '#' + esc(t)).join(' ')}${(s.concerns || []).map(c => ` <span class="chip concern">解：${esc(c)}</span>`).join('')}${s.uses ? ` <span class="uses">被用 ${s.uses} 次</span>` : ''}</div>
+    <input type="text" data-note placeholder="給夥伴的建議（退回時會顯示）" value="${esc(s.reviewNote || '')}" style="margin-top:10px">
+    <div class="acts" style="margin-top:10px">
+      ${s.status !== 'approved' ? '<button class="btn sm ok" type="button" data-a="ok">通過</button><button class="btn sm" type="button" data-a="okstar">通過並精選</button>' : `<button class="btn sm ghost" type="button" data-a="star" style="color:var(--purple)">${s.featured ? '取消精選' : '設為精選'}</button>`}
+      ${s.status !== 'rejected' ? '<button class="btn sm no" type="button" data-a="no">退回</button>' : ''}
+    </div></div>`;
+}
+function adRender(){
+  const d = adState.data, body = $('#adBody'), pend = d.stories.filter(s => s.status === 'pending');
+  $('#adTabs [data-t=review]').textContent = `待審核（${pend.length}）`;
+  if (adState.tab === 'review') body.innerHTML = pend.length ? pend.map(rvCard).join('') : '<div class="empty">都審完了，辛苦了！</div>';
+  if (adState.tab === 'all') body.innerHTML = d.stories.length ? d.stories.map(rvCard).join('') : '<div class="empty">還沒有投稿</div>';
+  if (adState.tab === 'reward') {
+    const tot = d.members.reduce((a, m) => a + m.earned, 0), giv = d.members.reduce((a, m) => a + m.given, 0);
+    body.innerHTML = `<p><b>活動期間 ${esc(periodTxt(d))}</b></p>
+      <p class="small muted">應得包數＝通過級距（1–2 則共 1 包、3–4 則共 2 包、5 則以上共 3 包）＋故事被用滿 5 次的則數。抽獎券＝滿 5 則 1 張＋每則精選 1 張。實際發什麼、發幾包由皇家決定，填好按儲存，夥伴就會在「我的獎勵」看到。</p>
+      <p>活動應得合計 <b>${tot}</b> 包，已發 <b>${giv}</b> 包，抽獎券共 <b>${d.members.reduce((a, m) => a + (m.tickets || 0), 0)}</b> 張（抽出 6 份皇家驚喜禮）<button class="btn sm ghost" style="color:var(--purple)" type="button" id="copyDraw">複製抽獎名單</button></p>
+      ${d.members.length ? `<table class="stack"><thead><tr><th>夥伴</th><th>通過</th><th>審核中</th><th>應得</th><th>抽獎券</th><th>已發</th><th>給夥伴的留言</th><th></th></tr></thead><tbody>${d.members.sort((a, b) => b.approved - a.approved).map(m => `<tr data-key="${esc(m.key)}" data-name="${esc(m.name)}"><td><b>${esc(m.name)}</b> <span class="small muted">#${esc(m.key.split('#').pop())}</span></td><td class="n">${m.approved}</td><td class="n">${m.pending}</td><td class="n"><b>${m.earned}</b> 包${m.usePacks ? `<div class="small muted">含被用 ${m.usePacks}</div>` : ""}</td><td class="n">${m.tickets || 0} 張</td><td><input type="number" min="0" max="99" value="${m.given}" data-g style="width:80px"></td><td><input type="text" value="${esc(m.note)}" data-n placeholder="例如：小白瓶 ×2"></td><td><button class="btn sm" type="button" data-save>儲存</button></td></tr>`).join('')}</tbody></table>` : '<div class="empty">這次活動還沒有投稿</div>'}`;
+  }
+  if (adState.tab === 'set') {
+    body.innerHTML = `<div class="form"><div class="field"><label>活動期間</label><div class="two" style="grid-template-columns:1fr 1fr"><input type="date" id="stStart" value="${esc(d.settings.start || d.start)}" aria-label="開始日"><input type="date" id="stEnd" value="${esc(d.settings.end || d.end)}" aria-label="結束日"></div><div class="hint">這段期間內送出、並通過審核的投稿，才會算進集氣和試用包。換下一檔活動時，改日期就會重新計算。</div></div>
+      <div class="field"><label for="stGoal">集氣目標（則）</label><input type="number" id="stGoal" min="1" value="${esc(d.settings.goal || 100)}"></div>
+      <div class="field"><label for="stPrize">集氣獎勵說明（首頁顯示）</label><input type="text" id="stPrize" maxlength="120" value="${esc(d.settings.prize || '')}"></div>
+      <button class="btn" type="button" id="stSave">儲存設定</button>
+      <p class="small muted" style="margin-top:16px">皇家密碼要在 Apps Script 的「指令碼屬性」裡修改。</p></div>`;
+  }
+}
+$('#adBody').onclick = async e => {
+  const pass = ss.get('jmPass');
+  const a = e.target.closest('[data-a]');
+  if (a) {
+    const card = a.closest('.rv'), id = card.dataset.id, s = adState.data.stories.find(x => x.id === id), note = card.querySelector('[data-note]').value.trim();
+    const p = {action:'review', pass, id, note};
+    if (a.dataset.a === 'ok') p.status = 'approved';
+    if (a.dataset.a === 'okstar') { p.status = 'approved'; p.featured = true; }
+    if (a.dataset.a === 'star') p.featured = !s.featured;
+    if (a.dataset.a === 'no') { if (!note) { toast('退回時請寫一句建議給夥伴'); card.querySelector('[data-note]').focus(); return; } p.status = 'rejected'; p.featured = false; }
+    a.disabled = true;
+    const r = await apiPost(p);
+    if (!r.ok) { toast(r.error); a.disabled = false; return; }
+    if (p.status) s.status = p.status; if (typeof p.featured === 'boolean') s.featured = p.featured; s.reviewNote = note;
+    toast(p.status === 'rejected' ? '已退回' : p.status === 'approved' ? '已通過' : '已更新'); adRender(); loadList();
+    return;
+  }
+  if (e.target.id === 'copyDraw') { const lines = []; adState.data.members.forEach(m => { for (let i = 1; i <= (m.tickets || 0); i++) lines.push(`${m.name}（末碼 ${m.key.split('#').pop()}）第 ${i} 張`); }); copyText(lines.length ? lines.join('\n') : '目前還沒有人得到抽獎券'); return; }
+  const sv = e.target.closest('[data-save]');
+  if (sv) {
+    const tr = sv.closest('tr'), given = tr.querySelector('[data-g]').value, note = tr.querySelector('[data-n]').value.trim();
+    sv.disabled = true;
+    const r = await apiPost({action:'reward', pass, key:tr.dataset.key, name:tr.dataset.name, given, note});
+    sv.disabled = false;
+    if (!r.ok) { toast(r.error); return; }
+    const m = adState.data.members.find(x => x.key === tr.dataset.key); m.given = +given || 0; m.note = note; toast('已儲存'); adRender();
+    return;
+  }
+  if (e.target.id === 'stSave') {
+    const start = $('#stStart').value, end = $('#stEnd').value;
+    if (!start || !end || start > end) { toast('活動日期不正確'); return; }
+    const r = await apiPost({action:'settings', pass, goal:$('#stGoal').value, prize:$('#stPrize').value.trim(), start, end});
+    if (!r.ok) { toast(r.error); return; }
+    toast('設定已儲存'); adLoad(pass); loadList();
+  }
+};
+
+/* ---------- 啟動 ---------- */
+$('#demo').hidden = !DEMO;
+window.addEventListener('hashchange', route);
+route();
+loadList();
+setTimeout(silentCheck, 800);
+$('#demoCele').onclick = async () => {
+  if (!$('#mName').value) { $('#mName').value = '範例・小琪'; $('#mTail').value = '1111'; }
+  const r = await apiGet({action:'me', key:'範例・小琪#1111'});
+  if (r && r.ok) celebrate(r, '範例・小琪#1111', true);
+};
+}
+</script>
+</body>
+</html>
